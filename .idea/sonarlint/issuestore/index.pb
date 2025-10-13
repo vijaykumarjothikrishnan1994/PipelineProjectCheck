@@ -8,5 +8,15 @@ B
 :
 
 testng.xml,5\2\522a7a4e21649af06297e31a9e33f13bb4fd3022
-D
-src/test/apt/Run.xml,2\3\231aa6fb076788fb7cb8a5147ce0179ad5e6dc8e
+B
+docker-compose.yml,3\5\35b8c13cf2eb2a194eada000eb310d65aed53b2a
+<
+run_tests.sh,d\a\da8c3529949805abe1b73685532823c3fb63b1a9
+g
+7src/main/java/seleniumDemoPack/LaunchRemoteBrowser.java,6\1\6120cdf3bad506ba828f0d6ec0c56b45b3c58afa
+K
+src/main/java/Register.file,c\6\c6b9549b871cfeacc89a4b92f2115848f9e14370
+J
+src/test/resources/Run.xml,7\6\765dea1a5b0c47475ca0ffa9b0339f3aac58a761
+A
+src/test/site.xml,6\0\609b7a9d5c35eeda37f959dd34005c288924a9b5

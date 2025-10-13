@@ -4,6 +4,8 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.Assert;
+import org.testng.annotations.Test;
+//import org.testng.annotations.Test ;
 
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -11,7 +13,7 @@ import java.net.URL;
 public class LaunchRemoteBrowser {
 
 
-
+@Test
     public void GridRemoteStart() throws InterruptedException {
         URL remoteUrl = null;
         try {
@@ -55,8 +57,8 @@ public class LaunchRemoteBrowser {
 
     public static void main(String[] args) throws Exception {
 
-        LaunchRemoteBrowser obj = new LaunchRemoteBrowser();
-        obj.GridRemoteStart();
+       /* LaunchRemoteBrowser obj = new LaunchRemoteBrowser();
+        obj.GridRemoteStart();*/
 
     }
 }
