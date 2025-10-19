@@ -18,5 +18,3 @@ K
 src/main/java/Register.file,c\6\c6b9549b871cfeacc89a4b92f2115848f9e14370
 J
 src/test/resources/Run.xml,7\6\765dea1a5b0c47475ca0ffa9b0339f3aac58a761
-A
-src/test/site.xml,6\0\609b7a9d5c35eeda37f959dd34005c288924a9b5

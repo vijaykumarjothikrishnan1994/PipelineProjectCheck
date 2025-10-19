@@ -1,5 +1,6 @@
 package seleniumDemoPack;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
@@ -17,7 +18,11 @@ public class LaunchRemoteBrowser {
     public void GridRemoteStart() throws InterruptedException {
         URL remoteUrl = null;
         try {
-            remoteUrl = new URL("http://10.198.40.121:4444/wd/hub");
+           // remoteUrl = new URL("http://10.52.86.121:4444");
+            remoteUrl = new URL("http://localhost:4444/wd/hub");
+
+
+           // http://10.52.86.121:4444/status
         } catch (MalformedURLException e) {
             throw new RuntimeException(e);
         }
@@ -32,7 +37,7 @@ public class LaunchRemoteBrowser {
         WebDriver driver = new RemoteWebDriver(remoteUrl, options);
         driver.manage().window().maximize();
 
-        System.out.println("Remote WebDriver session started and tehe browser is launching...");
+        System.out.println("Remote WebDriver session started and the browser is launching...");
         driver.get("https://www.google.com");
         Thread.sleep(2000);
         driver.get("https://demo.automationtesting.in/Register.html");
